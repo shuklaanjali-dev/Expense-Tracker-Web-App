@@ -1,0 +1,23 @@
+[
+    {
+        "id": 10000000001,
+        "title": "dosa",
+        "amount": 1230.0,
+        "category": "Food",
+        "date": "21-01-2026"
+    },
+    {
+        "id": 10000000003,
+        "title": "Shoes",
+        "amount": 1245.0,
+        "category": "Shopping",
+        "date": "21-01-2026"
+    },
+    {
+        "id": 10000000004,
+        "title": "NAil_Color",
+        "amount": 1234.0,
+        "category": "Shopping",
+        "date": "21-01-2026"
+    }
+]
